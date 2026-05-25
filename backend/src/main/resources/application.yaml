@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: CarteiraDB
+  datasource:
+    url: jdbc:mariadb://localhost:3306/minhaCarteira
+    username: aula
+    password: Senha2026
+    driver-class-name: org.mariadb.jdbc.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.MariaDBDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
